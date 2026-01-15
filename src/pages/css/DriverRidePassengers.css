@@ -1,0 +1,201 @@
+/* ================================
+   DRIVER PASSENGERS PAGE
+================================ */
+
+.driver-passengers-page {
+    max-width: 2000px;
+    margin: 40px auto;
+    padding: 32px;
+    background: #f3f4f6;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================================
+   CARD
+================================ */
+
+.driver-passengers-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================================
+   TITLE
+================================ */
+
+.driver-passengers-card h2 {
+    font-size: 52px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+/* ================================
+   EMPTY / LOADING / ERROR TEXT
+================================ */
+
+.loading-text,
+.error-text,
+.empty-text {
+    font-size: 36px;
+    text-align: center;
+    color: #6b7280;
+    margin-top: 20px;
+}
+
+.error-text {
+    color: #dc2626;
+}
+
+/* ================================
+   TABLE
+================================ */
+
+.passenger-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Table head */
+.passenger-table thead {
+    background-color: #111827;
+}
+
+.passenger-table th {
+    padding: 20px;
+    text-align: left;
+    font-size: 38px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* Table body */
+.passenger-table td {
+    padding: 18px 20px;
+    font-size: 36px;
+    color: #1f2937;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.passenger-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Hover */
+.passenger-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* ================================
+   STATUS BADGES
+================================ */
+
+.status {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Pending */
+.status.pending {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* Confirmed */
+.status.confirmed {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+/* Rejected */
+.status.rejected {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* ================================
+   ACTION BUTTONS
+================================ */
+
+.confirm-btn,
+.reject-btn {
+    padding: 12px 22px;
+    font-size: 30px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.confirm-btn {
+    background-color: #16a34a;
+    color: #ffffff;
+    margin-right: 10px;
+}
+
+.confirm-btn:hover {
+    background-color: #15803d;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(22, 163, 74, 0.35);
+}
+
+.reject-btn {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+.reject-btn:hover {
+    background-color: #b91c1c;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(220, 38, 38, 0.35);
+}
+
+/* Dash for disabled actions */
+.passenger-table td span {
+    font-size: 34px;
+    color: #9ca3af;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1024px) {
+    .driver-passengers-card h2 {
+        font-size: 44px;
+    }
+
+    .passenger-table th,
+    .passenger-table td {
+        font-size: 32px;
+    }
+
+    .status {
+        font-size: 28px;
+    }
+
+    .confirm-btn,
+    .reject-btn {
+        font-size: 26px;
+        padding: 10px 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .passenger-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

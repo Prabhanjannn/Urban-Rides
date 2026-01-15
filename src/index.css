@@ -1,0 +1,50 @@
+html,
+body,
+#root {
+    height: 100%;
+    margin: 0;
+}
+
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   ROOT
+========================= */
+#root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+/* =========================
+   APP LAYOUT
+========================= */
+.app-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* This is KEY */
+.app-content {
+    flex: 1;
+    /* pushes footer down */
+    display: flex;
+    flex-direction: column;
+}

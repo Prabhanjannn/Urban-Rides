@@ -1,0 +1,101 @@
+/* =========================
+   REGISTER PAGE
+========================= */
+.register-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* 🔥 Background image */
+    background-image: url("/Images/LoginPageImage.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    padding: 2rem;
+    font-family: "Segoe UI", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+/* Card */
+.register-container {
+    width: 100%;
+    max-width: 800px;
+    background: #ffffff;
+    padding: 4rem 4rem;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Heading */
+.register-container h2 {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 2rem;
+}
+
+/* Inputs and Select */
+.register-container input,
+.register-container select {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 3.0rem;
+    margin-bottom: 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.register-container input:focus,
+.register-container select:focus {
+    outline: none;
+    border-color: #090909;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.2);
+}
+
+/* Button */
+.register-container button {
+    width: 100%;
+    padding: 1.2rem;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(135deg, #0d0d0d, #0e0e0f);
+    color: #ffffff;
+    font-size: 3.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.register-container button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+/* Error Message */
+.register-container .error {
+    color: #dc2626;
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .register-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .register-container h2 {
+        font-size: 4.4rem;
+    }
+
+    .register-container input,
+    .register-container select,
+    .register-container button {
+        font-size: 3.4rem;
+        padding: 0.9rem 1rem;
+    }
+}

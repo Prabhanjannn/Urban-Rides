@@ -1,0 +1,153 @@
+/* DashboardPage.css */
+
+.dashboard {
+    padding: 60px 80px;
+    background: linear-gradient(180deg, #f9fafb, #eef2ff);
+    min-height: calc(100vh - 90px);
+    font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.dashboard-header {
+    margin-bottom: 45px;
+}
+
+.dashboard-header h1 {
+    font-size: 68px;
+    font-weight: bold;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.dashboard-header p {
+    font-size: 28px;
+    color: #6b7280;
+}
+
+/* ===== CARDS GRID ===== */
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 32px;
+}
+
+/* ===== CARD BASE ===== */
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: currentColor;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== ICON ===== */
+.card-icon {
+    font-size: 72px;
+    margin-bottom: 18px;
+}
+
+/* ===== TITLE ===== */
+.card h3 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1f2937;
+}
+
+/* ===== NUMBER ===== */
+.card span {
+    display: block;
+    font-size: 76px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* ===== DESCRIPTION ===== */
+.card p {
+    font-size: 24px;
+    color: #6b7280;
+}
+
+/* ===== COLOR THEMES ===== */
+.card.users {
+    color: #4f46e5;
+}
+
+.card.drivers {
+    color: #16a34a;
+}
+
+.card.rides {
+    color: #0284c7;
+}
+
+.card.bookings {
+    color: #dc2626;
+}
+
+/* ===== RECENT ACTIVITY ===== */
+.recent-activity {
+    margin-top: 50px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.recent-activity h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.recent-activity ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-activity li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 26px;
+}
+
+.recent-activity li:last-child {
+    border-bottom: none;
+}
+
+.recent-activity .message {
+    color: #1f2937;
+    font-weight: 500;
+}
+
+.recent-activity .time {
+    color: #6b7280;
+    font-size: 22px;
+}
+
+.recent-activity .empty {
+    color: #6b7280;
+    font-size: 24px;
+}

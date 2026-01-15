@@ -1,0 +1,182 @@
+/* ================================
+   PAGE LAYOUT
+================================ */
+.rides-page {
+    width: 100%;
+    padding: 32px;
+    background-color: #f8fafc;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ================================
+   HEADER
+================================ */
+.rides-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.rides-header h1 {
+    font-size: 56px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+/* Create Ride button */
+.rides-header button {
+    padding: 10px 18px;
+    background-color: #0b0b0b;
+    color: white;
+    font-size: 44px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.rides-header button:hover {
+    background-color: #020202;
+    transform: translateY(-1px);
+}
+
+/* ================================
+   TABLE CARD
+================================ */
+.rides-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ================================
+   TABLE HEAD
+================================ */
+.rides-table th {
+    background-color: #f1f5f9;
+    padding: 14px;
+    text-align: left;
+    font-size: 43px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #070707;
+}
+
+/* ================================
+   TABLE BODY
+================================ */
+.rides-table td {
+    padding: 44px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 44px;
+    color: #0a0a0a;
+}
+
+.rides-table tr:hover {
+    background-color: #f8fafc;
+}
+
+/* ================================
+   ACTION BUTTONS
+================================ */
+.rides-table button {
+    padding: 6px 14px;
+    font-size: 43px;
+    font-weight: 600;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background-color: #0b0b0b;
+    color: white;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.rides-table button:hover {
+    background-color: #090909;
+    transform: translateY(-1px);
+}
+
+/* Sold out */
+.sold-out {
+    color: #0e0d0d;
+    font-weight: 700;
+    font-size: 43px;
+}
+
+/* ================================
+   DRIVER BUTTON
+================================ */
+.view-passengers-btn {
+    background-color: #050505;
+}
+
+.view-passengers-btn:hover {
+    background-color: #070707;
+}
+
+/* Search Bar Container */
+.rides-search {
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    /* Align to left */
+}
+
+/* Search Input */
+.rides-search input {
+    width: 100%;
+    /* Full width */
+    max-width: 1100px;
+    /* Optional max width */
+    padding: 10px 15px;
+    /* Comfortable padding */
+    font-size: 44px;
+    /* Readable font */
+    border: 1px solid #ccc;
+    /* Light border */
+    border-radius: 8px;
+    /* Rounded corners */
+    outline: none;
+    /* Remove default focus outline */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Input Focus */
+.rides-search input:focus {
+    border-color: #0e0e0e;
+    /* Green border on focus */
+    box-shadow: 0 0 5px rgba(16, 16, 16, 0.5);
+    /* subtle glow */
+}
+
+
+/* ================================
+   RESPONSIVE (MOBILE)
+================================ */
+@media (max-width: 768px) {
+    .rides-page {
+        padding: 20px;
+    }
+
+    .rides-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .rides-table {
+        font-size: 43px;
+        overflow-x: auto;
+        display: block;
+    }
+
+    .rides-table th,
+    .rides-table td {
+        padding: 12px;
+    }
+}

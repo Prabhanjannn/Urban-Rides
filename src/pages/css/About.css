@@ -1,0 +1,248 @@
+/* RESET (important for full width) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE */
+.about-page {
+    width: 4500px;
+    min-height: 100vh;
+    background: linear-gradient(to right, #f5f7fa, white);
+}
+
+/* ================= HERO IMAGE (NO PIXEL BREAK) ================= */
+.about-hero-image {
+    width: 100%;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: white;
+    /* optional: hides empty space */
+}
+
+.about-hero-image img {
+    max-width: 2000px;
+    /* ⬅️ LIMIT image width */
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* ⬅️ PREVENT stretching */
+    object-position: center;
+    display: block;
+}
+
+/* ================= HERO TEXT ================= */
+.about-hero {
+    width: 100%;
+    padding: 5rem 8rem;
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 72px;
+    font-weight: 800;
+    margin-bottom: 24px;
+    color: #111;
+}
+
+.about-hero p {
+    font-size: 32px;
+    color: #000;
+    line-height: 1.6;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* ================= CONTENT SECTION ================= */
+.about-content {
+    width: 100%;
+    padding: 5rem 8rem;
+    display: flex;
+    gap: 3rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ================= CARDS ================= */
+.about-card {
+    background: #ffffff;
+    padding: 3.5rem;
+    border-radius: 22px;
+    flex: 1 1 420px;
+    max-width: 720px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+}
+
+.about-card h2 {
+    font-size: 40px;
+    margin-bottom: 16px;
+    color: #111;
+}
+
+.about-card p {
+    font-size: 54px;
+    color: #000;
+    line-height: 1.6;
+}
+
+.about-hero p {
+    font-size: 48px;
+    /* ⬅️ increase here */
+    color: #000;
+    line-height: 1.7;
+    /* slightly more breathing space */
+    max-width: 1400px;
+    /* makes it feel wider & premium */
+    margin: 0 auto;
+    font-weight: 500;
+    /* optional: cleaner look */
+}
+
+/* ================= WHY URBAN RIDES ================= */
+.about-why {
+    width: 100%;
+    padding: 6rem 8rem;
+    background: linear-gradient(to right, #ffffff, #f5f7fa);
+    text-align: center;
+}
+
+.about-why h2 {
+    font-size: 64px;
+    font-weight: 800;
+    margin-bottom: 4rem;
+    color: #111;
+}
+
+/* FEATURES GRID */
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 3rem;
+    max-width: 2200px;
+    margin: 0 auto;
+}
+
+/* FEATURE CARD */
+.feature {
+    background: #ffffff;
+    padding: 3.5rem 3rem;
+    border-radius: 22px;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.2);
+}
+
+/* FEATURE TITLE */
+.feature h3 {
+    font-size: 56px;
+    margin-bottom: 1.5rem;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* FEATURE TEXT */
+.feature p {
+    font-size: 54px;
+    color: #000;
+    line-height: 1.6;
+    max-width: 500px;
+    margin: 0 auto;
+    font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .about-why {
+        padding: 5rem 4rem;
+    }
+
+    .about-why h2 {
+        font-size: 56px;
+    }
+
+    .feature h3 {
+        font-size: 42px;
+    }
+
+    .feature p {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-why {
+        padding: 4rem 2rem;
+    }
+
+    .about-why h2 {
+        font-size: 48px;
+    }
+
+    .feature h3 {
+        font-size: 38px;
+    }
+
+    .feature p {
+        font-size: 38px;
+    }
+}
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .about-hero {
+        padding: 4rem 4rem;
+    }
+
+    .about-content {
+        padding: 4rem 4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 3rem 2rem;
+    }
+
+    .about-content {
+        padding: 3rem 2rem;
+    }
+
+    .about-hero h1 {
+        font-size: 70px;
+    }
+
+    .about-hero p {
+        font-size: 60px;
+    }
+
+    .about-card h2 {
+        font-size: 50px;
+    }
+
+    .about-card p {
+        font-size: 38px;
+    }
+}

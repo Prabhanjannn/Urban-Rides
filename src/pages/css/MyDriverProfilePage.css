@@ -1,0 +1,71 @@
+/* ================================
+   My Driver Profile Page
+================================ */
+
+.driver-profile-page {
+    max-width: 1500px;
+    margin: 80px auto;
+    padding: 40px;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* Page Title */
+.driver-profile-page h2 {
+    text-align: center;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 40px;
+}
+
+/* Profile text */
+.driver-profile-page p {
+    font-size: 3.6rem;
+    color: #1f2937;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Label (Name, License, Car) */
+.driver-profile-page p strong {
+    color: #374151;
+    font-weight: 600;
+    display: inline-block;
+    width: 220px;
+}
+
+/* Loading / Empty states */
+.driver-profile-page .info-message {
+    text-align: center;
+    font-size: 3.5rem;
+    color: #6b7280;
+}
+
+/* ================================
+   Responsive
+================================ */
+
+@media (max-width: 768px) {
+    .driver-profile-page {
+        padding: 24px;
+        margin: 40px 16px;
+    }
+
+    .driver-profile-page h2 {
+        font-size: 4.4rem;
+    }
+
+    .driver-profile-page p {
+        font-size: 3.4rem;
+    }
+
+    .driver-profile-page p strong {
+        width: auto;
+        display: block;
+        margin-bottom: 6px;
+    }
+}

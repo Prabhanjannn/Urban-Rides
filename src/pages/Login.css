@@ -1,0 +1,178 @@
+/* ==========================
+   LOGIN PAGE ONLY
+========================== */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+
+    background-image: url("/Images/LoginPageImage.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.login-page .login-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    /* keep card white */
+    padding: 3rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 5.5rem;
+    min-height: 1000px;
+}
+
+/* Title */
+.login-page .login-title {
+    font-size: 5.8rem;
+    font-weight: 700;
+    color: #000000;
+    /* black text */
+}
+
+/* Subheading */
+.login-page .login-label {
+    font-size: 4.3rem;
+    font-weight: 500;
+    color: #000000;
+    /* black text */
+    margin-bottom: 1.5rem;
+}
+
+/* Form */
+.login-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/* Inputs */
+.login-page input {
+    width: 100%;
+    padding: 1rem 1.2rem;
+    font-size: 3.0rem;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    transition: all 0.2s ease;
+    color: #000000;
+    /* input text black */
+}
+
+.login-page input::placeholder {
+    color: #6b7280;
+    /* gray placeholder */
+}
+
+.login-page input:focus {
+    outline: none;
+    border-color: #060606;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2);
+}
+
+/* Error */
+.login-page .login-error {
+    color: #dc2626;
+    font-size: 3.2rem;
+    text-align: left;
+    margin-top: -8px;
+}
+
+/* Button */
+.login-page .login-button {
+    padding: 1rem;
+    font-size: 3.6rem;
+    font-weight: 700;
+    color: #ffffff;
+    /* button text white */
+    background: #000000;
+    /* black button */
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.login-page .login-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.login-page .login-button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Forgot Password link centered */
+.forgot-password {
+    text-align: center;
+    /* center it */
+    margin: 1rem 0 1.5rem 0;
+    /* adjust spacing */
+}
+
+.forgot-password a {
+    color: #4338ca;
+    /* purple-ish link */
+    font-size: 42px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.forgot-password a:hover {
+    color: #0d0d0d;
+    text-decoration: underline;
+}
+
+/* ==========================
+   Responsive
+========================== */
+@media (max-width: 768px) {
+    .login-page .login-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .login-page .login-title {
+        font-size: 4.4rem;
+    }
+
+    .login-page input,
+    .login-page .login-button {
+        font-size: 1.3rem;
+        padding: 0.9rem 1rem;
+    }
+
+    .login-page .login-label {
+        font-size: 3.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-page .login-container {
+        padding: 1.5rem 1rem;
+    }
+
+    .login-page .login-title {
+        font-size: 4rem;
+    }
+
+    .login-page input,
+    .login-page .login-button {
+        font-size: 1.2rem;
+        padding: 0.8rem 0.9rem;
+    }
+
+    .login-page .login-label {
+        font-size: 3rem;
+    }
+}

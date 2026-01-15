@@ -1,0 +1,416 @@
+/* ===========================
+   Home Page Container
+=========================== */
+.home-page {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, #f5f7fa, #c3cfe2);
+    padding: 4rem 2rem;
+    box-sizing: border-box;
+}
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    width: 100%;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+.hero-promo {
+    font-size: 48px;
+    /* adjust as needed */
+    font-weight: 700;
+    /* optional, makes it bold */
+    color: #222;
+    /* dark text for readability */
+    margin-bottom: 40px;
+    /* spacing below the promo text */
+    line-height: 1.4;
+    /* spacing between lines */
+}
+
+/* Hero Content (left) */
+.hero-content {
+    flex: 1;
+    min-width: 500px;
+}
+
+/* Location row */
+.location-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 44px;
+    margin-bottom: 24px;
+    color: #222;
+}
+
+.location-icon {
+    font-size: 78px;
+}
+
+.city {
+    font-weight: 700;
+}
+
+.change-city {
+    cursor: pointer;
+    text-decoration: underline;
+    color: #555;
+}
+
+/* Hero Title & Subtitle */
+.hero-title {
+    font-size: 92px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    color: #111;
+}
+
+.hero-subtitle {
+    font-size: 76px;
+    color: #444;
+    margin-bottom: 24px;
+}
+
+.promo-banner {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* Browse Rides Button */
+.btn-primary {
+    display: inline-block;
+    background-color: #646cff;
+    color: white;
+    padding: 1.2rem 3rem;
+    font-size: 50px;
+    font-weight: bold;
+    border-radius: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #4a54e1;
+    transform: translateY(-3px);
+}
+
+/* Hero Image (right) */
+.hero-visual {
+    flex: 1.2;
+    display: flex;
+    justify-content: flex-end;
+    min-width: 500px;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+    border-radius: 28px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    width: 100%;
+    padding: 0 2rem;
+    margin-top: 6rem;
+}
+
+.feature-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 18px;
+    flex: 1 1 30%;
+    min-width: 280px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+}
+
+.feature-card h2 {
+    font-size: 78px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    font-size: 48px;
+    color: #555;
+}
+
+/* ===========================
+   SHOWCASE IMAGES
+=========================== */
+.showcase {
+    width: 100%;
+    margin: 8rem 0 0 0;
+    padding: 0 2rem;
+}
+
+.showcase-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+}
+
+.showcase-card {
+    text-align: center;
+}
+
+.showcase-card img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 32px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.showcase-card img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35);
+}
+
+.showcase-card h3 {
+    font-size: 68px;
+    font-weight: 700;
+    margin: 24px 0 16px 0;
+    color: #111;
+}
+
+.showcase-card p {
+    font-size: 48px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.cta-banner {
+    background: linear-gradient(135deg, #4338ca, #6366f1);
+    color: #fff;
+    text-align: center;
+    padding: 5rem 2rem;
+    border-radius: 20px;
+    margin: 5rem 8rem;
+}
+
+.cta-banner h2 {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-banner p {
+    font-size: 4.8rem;
+    margin-bottom: 2rem;
+}
+
+.cta-banner .btn-primary {
+    background: #fff;
+    color: #4338ca;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-size: 2.8rem;
+    font-weight: 600;
+}
+
+.cta-banner .btn-primary:hover {
+    background: #e0e7ff;
+}
+
+.hero-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.feature-item img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.feature-item p {
+    font-size: 1.6rem;
+    color: #111;
+}
+/* ================= HERO BENEFITS ================= */
+.hero-benefits {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.8rem;
+}
+
+.hero-benefits h2 {
+    font-size: 66px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 1.5rem;
+}
+
+.hero-benefits .benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    background: #f3f4f6;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-benefits .benefit:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.hero-benefits .benefit span {
+    font-size: 32px;
+    line-height: 1;
+}
+
+.hero-benefits .benefit h3 {
+    font-size: 64px;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #111827;
+}
+
+.hero-benefits .benefit p {
+    font-size: 50px;
+    color: #4b5563;
+    line-height: 1.5;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+    .hero-benefits h2 {
+        font-size: 28px;
+    }
+
+    .hero-benefits .benefit h3 {
+        font-size: 20px;
+    }
+
+    .hero-benefits .benefit p {
+        font-size: 16px;
+    }
+
+    .hero-benefits .benefit span {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-benefits {
+        gap: 1.2rem;
+    }
+
+    .hero-benefits h2 {
+        font-size: 24px;
+    }
+
+    .hero-benefits .benefit h3 {
+        font-size: 18px;
+    }
+
+    .hero-benefits .benefit p {
+        font-size: 14px;
+    }
+
+    .hero-benefits .benefit span {
+        font-size: 24px;
+    }
+}
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 1440px) {
+    .hero-title {
+        font-size: 68px;
+    }
+
+    .hero-subtitle {
+        font-size: 48px;
+    }
+
+    .promo-banner {
+        font-size: 48px;
+    }
+
+    .feature-card h2 {
+        font-size: 58px;
+    }
+
+    .feature-card p {
+        font-size: 36px;
+    }
+
+    .showcase-card h3 {
+        font-size: 48px;
+    }
+
+    .showcase-card p {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-visual {
+        justify-content: center;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .showcase-row {
+        grid-template-columns: 1fr;
+    }
+
+    .showcase-card img {
+        height: 520px;
+    }
+
+    .showcase-card h3 {
+        font-size: 42px;
+    }
+
+    .showcase-card p {
+        font-size: 28px;
+    }
+}

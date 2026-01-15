@@ -1,0 +1,179 @@
+/* =========================
+   RESET (LOCAL)
+========================= */
+.navbar,
+.navbar * {
+    box-sizing: border-box;
+}
+
+/* =========================
+   MAIN NAVBAR
+========================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 220px;
+    padding: 0 48px;
+    background-color: #0a0a0a;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    font-family: "Segoe UI", Arial, sans-serif;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* =========================
+   LEFT (LOGO)
+========================= */
+.navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.navbar-logo-img {
+    height: 210px;
+    width: auto;
+    object-fit: contain;
+}
+
+.navbar-logo-text {
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+/* =========================
+   LINKS CONTAINER
+========================= */
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+/* =========================
+   NAV LINKS (ICON + TEXT)
+========================= */
+.navbar-links a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #f5f5f5;
+    text-decoration: none;
+    font-size: 52px;
+    font-weight: 500;
+
+    padding: 10px 18px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+/* Icon size */
+.navbar-links a svg {
+    font-size: 46px;
+}
+
+/* Hover */
+.navbar-links a:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+/* Active */
+.navbar-links a.active {
+    background-color: rgba(255, 255, 255, 0.22);
+    font-weight: 600;
+}
+
+/* =========================
+   LOGOUT BUTTON
+========================= */
+.btn-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-left: 12px;
+    padding: 10px 18px;
+
+    background-color: black;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+
+    font-size: 46px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Logout icon */
+.btn-logout svg {
+    font-size: 42px;
+}
+
+.btn-logout:hover {
+    background-color: #4338ca;
+    transform: translateY(-1px);
+}
+
+.btn-logout:active {
+    transform: translateY(0);
+}
+
+/* =========================
+   RESPONSIVE (TABLET & MOBILE)
+========================= */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        gap: 16px;
+    }
+
+    .navbar-left {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .navbar-logo-img {
+        height: 140px;
+    }
+
+    .navbar-logo-text {
+        font-size: 32px;
+    }
+
+    .navbar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .navbar-links a {
+        font-size: 18px;
+        padding: 8px 14px;
+    }
+
+    .navbar-links a svg {
+        font-size: 20px;
+    }
+
+    .btn-logout {
+        font-size: 18px;
+        padding: 8px 14px;
+        margin-left: 0;
+    }
+
+    .btn-logout svg {
+        font-size: 18px;
+    }
+
+    
+}

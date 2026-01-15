@@ -1,0 +1,168 @@
+/* ================================
+   Page Wrapper
+   ================================ */
+.bookings-page {
+    max-width: 2200px;
+    margin: 40px auto;
+    padding: 32px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f9fafb;
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+}
+
+/* ================================
+   Page Heading
+   ================================ */
+.bookings-page h2 {
+    font-size: 4rem;
+    /* slightly smaller than 44px */
+    color: #1f2937;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    text-align: center;
+}
+
+/* ================================
+   Empty state text
+   ================================ */
+.bookings-page p {
+    font-size: 3.8rem;
+    /* readable */
+    color: #6b7280;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+/* ================================
+   Booking Form (optional)
+   ================================ */
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    margin-bottom: 2rem;
+}
+
+/* Select dropdown */
+.booking-form select {
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    font-size: 3.6rem;
+    background: #ffffff;
+    color: #0f172a;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-form select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2);
+}
+
+/* Submit button */
+.booking-form button {
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+    font-size: 3.6rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.booking-form button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+.booking-form button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* ================================
+   Bookings Table
+   ================================ */
+.bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.bookings-table th {
+    text-align: left;
+    padding: 18px 20px;
+    background: #f3f4f6;
+    font-size: 4.6rem;
+    font-weight: 700;
+    color: #374151;
+}
+
+.bookings-table td {
+    padding: 18px 20px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 3.6rem;
+    color: #1f2937;
+}
+
+.bookings-table tr:hover {
+    background: #f9fafb;
+    transition: background 0.2s;
+}
+
+/* ================================
+   Responsive
+   ================================ */
+@media (max-width: 1024px) {
+    .bookings-page h2 {
+        font-size: 2.5rem;
+    }
+
+    .booking-form select,
+    .booking-form button,
+    .bookings-table th,
+    .bookings-table td {
+        font-size: 1.4rem;
+        padding: 14px 16px;
+    }
+}
+
+@media (max-width: 640px) {
+    .bookings-page {
+        padding: 20px;
+    }
+
+    .bookings-page h2 {
+        font-size: 2rem;
+    }
+
+    .booking-form {
+        padding: 1.5rem;
+    }
+
+    .booking-form select,
+    .booking-form button,
+    .bookings-table th,
+    .bookings-table td {
+        font-size: 1.2rem;
+        padding: 12px 14px;
+    }
+}

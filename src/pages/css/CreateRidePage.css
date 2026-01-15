@@ -1,0 +1,98 @@
+/* =========================
+   Create Ride Page
+========================= */
+.create-ride-page {
+    max-width: 800px;
+    /* narrower for readability */
+    margin: 60px auto;
+    padding: 30px 25px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Page Title */
+.create-ride-page h2 {
+    font-size: 4rem;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 30px;
+}
+
+/* Form */
+.create-ride-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Inputs */
+.create-ride-page input,
+.create-ride-page select {
+    width: 100%;
+    padding: 16px 20px;
+    font-size: 3.6rem;
+    border-radius: 12px;
+    border: 1px solid #d1d5db;
+    transition: all 0.2s ease;
+    color: #111827;
+}
+
+/* Date input placeholder color */
+.create-ride-page input::placeholder {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+/* Focus effect */
+.create-ride-page input:focus,
+.create-ride-page select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.2);
+}
+
+/* Button */
+.create-ride-page button {
+    padding: 16px 20px;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #fff;
+    background-color: #000;
+    /* black button */
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.create-ride-page button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+.create-ride-page button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .create-ride-page {
+        padding: 20px 15px;
+    }
+
+    .create-ride-page h2 {
+        font-size: 4.4rem;
+    }
+
+    .create-ride-page input,
+    .create-ride-page select,
+    .create-ride-page button {
+        font-size: 4.4rem;
+        padding: 14px 16px;
+    }
+}

@@ -1,0 +1,57 @@
+/* CreateDriverProfilePage.css */
+
+.driver-profile-page {
+    max-width: 1500px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f9fafb;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.driver-profile-page h2 {
+    font-size: 66px;
+    color: #4f46e5;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* FORM */
+.driver-profile-page form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.driver-profile-page select,
+.driver-profile-page input {
+    padding: 12px;
+    font-size: 56px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.driver-profile-page select:focus,
+.driver-profile-page input:focus {
+    outline: none;
+    border-color: #4f46e5;
+}
+
+/* BUTTON */
+.driver-profile-page button {
+    padding: 12px;
+    font-size: 56px;
+    border-radius: 6px;
+    border: none;
+    background-color: #4f46e5;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.driver-profile-page button:hover {
+    background-color: #4338ca;
+}
